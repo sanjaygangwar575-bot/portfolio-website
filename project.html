@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    /* MAIN BACKGROUND */
+
+body {
+    margin: 0;
+    background: #05051c;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND DESIGN */
+
+.background-design {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #08001f,
+            #05051c,
+            #0b0030
+        );
+
+    overflow: hidden;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* TOP PURPLE WAVE */
+
+.top-wave {
+    position: absolute;
+
+    top: -180px;
+    left: -120px;
+
+    width: 650px;
+    height: 350px;
+
+    background: linear-gradient(
+        120deg,
+        #4500ff,
+        #9700ff,
+        #250080
+    );
+
+    border-radius: 40% 0 60% 30%;
+
+    transform: rotate(-15deg);
+
+    filter: drop-shadow(0 0 25px #7200ff);
+}
+
+/* TOP CIRCLE */
+
+.purple-circle {
+    position: absolute;
+
+    top: -130px;
+    right: -100px;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #7200ff,
+        #270080
+    );
+
+    opacity: 0.8;
+}
+
+/* GLOW LIGHT */
+
+.glow {
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+
+    background: #7000ff;
+
+    filter: blur(90px);
+
+    opacity: 0.8;
+}
+
+.glow-one {
+    top: 15%;
+    left: 12%;
+}
+
+.glow-two {
+    bottom: 15%;
+    right: 10%;
+}
+
+/* BOTTOM PURPLE WAVE */
+
+.bottom-wave {
+    position: absolute;
+
+    bottom: -250px;
+    right: -100px;
+
+    width: 850px;
+    height: 400px;
+
+    background: linear-gradient(
+        120deg,
+        #3100a0,
+        #7900ff,
+        #b000ff
+    );
+
+    border-radius: 50% 0 0 0;
+
+    transform: rotate(-10deg);
+
+    box-shadow: 0 -10px 40px #7000ff;
+}
+
+/* DOTS DESIGN */
+
+.dots {
+    position: absolute;
+
+    width: 120px;
+    height: 160px;
+
+    background-image: radial-gradient(
+        #9200ff 3px,
+        transparent 3px
+    );
+
+    background-size: 25px 25px;
+}
+
+.dots-left {
+    bottom: 50px;
+    left: 30px;
+}
+
+.dots-right {
+    top: 30px;
+    right: 40px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .top-wave {
+        width: 350px;
+        height: 220px;
+    }
+
+    .bottom-wave {
+        width: 450px;
+        height: 250px;
+    }
+}
+    /* Navbar */
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 8%;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 24px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 1px;
+    
+    }
+
+
+    .sg-box{
+    position: relative;
+    align-items: center;
+    font-size: 80px;
+       /* यह ज़रूरी है ताकि अंदर के अक्षर इसी बॉक्स के हिसाब से सेट हों */
+    width: 125px;
+    height: 170px;
+    font-weight: 900;
+    }
+
+    .letter-g {
+        position: relative;
+        top: 20px;
+        left: 35px;
+        font-size: 80px;
+        color: rgb(255, 255, 255);
+        z-index: 1;           /* कम नंबर = पीछे रहेगा */
+    }
+
+    .letter-s {
+        position: absolute;
+        top: 10px;            /* इसे थोड़ा ऊपर या नीचे खिसकाकर एडजस्ट करें */
+        left: 10px;
+        font-size: 80px;
+        z-index: 2;    
+        background: linear-gradient(90deg, #b152d3, #da3ff9);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;       /* ज़्यादा नंबर = ऊपर रहेगा */
+    }
+
+    .menu a {
+      color: #ccc;
+      text-decoration: none;
+      margin: 0 12px;
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+    .menu a.active,
+    .menu a:hover {
+      background: linear-gradient(90deg, #6825a7, #f63bd4);
+      color: white;
+    }
+    footer {
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 40px;
+    border-top: 1px solid #8500ff;
+    color: #ddd;
+    background-color: #19084a;
+}
+    </style>
+</head>
+<body>
+    <div class="background-design">
+
+    <div class="top-wave"></div>
+
+    <div class="purple-circle"></div>
+
+    <div class="glow glow-one"></div>
+
+    <div class="glow glow-two"></div>
+
+    <div class="bottom-wave"></div>
+
+    <div class="dots dots-left"></div>
+
+    <div class="dots dots-right"></div>
+
+</div>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">
+        <div class="sg-box">
+            <span class="letter-s">S</span>
+            <span class="letter-g">G</span>
+        </div>Sanjay Gangwar</div>
+    <div class="menu">
+      <a href="index.html">🏛️ Home</a>
+      <a href="about.html">👤 About</a>
+      <a href="project.html" class="active"> 🚀 Projects</a>
+      <a href="contact.html">📧 Contact</a>
+    </div>
+  </nav>
+    <footer>
+    © 2026 Sanjay Gangwar | All Rights Reserved ❤️
+    </footer>
+</body>
+</html>

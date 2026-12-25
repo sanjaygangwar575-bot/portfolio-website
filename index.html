@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sanjay Gangwar - Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    /* MAIN BACKGROUND */
+
+body {
+    margin: 0;
+    background: #05051c;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND DESIGN */
+
+.background-design {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #08001f,
+            #05051c,
+            #0b0030
+        );
+
+    overflow: hidden;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* TOP PURPLE WAVE */
+
+.top-wave {
+    position: absolute;
+
+    top: -180px;
+    left: -120px;
+
+    width: 650px;
+    height: 350px;
+
+    background: linear-gradient(
+        120deg,
+        #4500ff,
+        #9700ff,
+        #250080
+    );
+
+    border-radius: 40% 0 60% 30%;
+
+    transform: rotate(-15deg);
+
+    filter: drop-shadow(0 0 25px #7200ff);
+}
+
+/* TOP CIRCLE */
+
+.purple-circle {
+    position: absolute;
+
+    top: -130px;
+    right: -100px;
+
+    width: 350px;
+    height: 350px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #7200ff,
+        #270080
+    );
+
+    opacity: 0.8;
+}
+
+/* GLOW LIGHT */
+
+.glow {
+    position: absolute;
+
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+
+    background: #7000ff;
+
+    filter: blur(90px);
+
+    opacity: 0.8;
+}
+
+.glow-one {
+    top: 15%;
+    left: 12%;
+}
+
+.glow-two {
+    bottom: 15%;
+    right: 10%;
+}
+
+/* BOTTOM PURPLE WAVE */
+
+.bottom-wave {
+    position: absolute;
+
+    bottom: -250px;
+    right: -100px;
+
+    width: 850px;
+    height: 400px;
+
+    background: linear-gradient(
+        120deg,
+        #3100a0,
+        #7900ff,
+        #b000ff
+    );
+
+    border-radius: 50% 0 0 0;
+
+    transform: rotate(-10deg);
+
+    box-shadow: 0 -10px 40px #7000ff;
+}
+
+/* DOTS DESIGN */
+
+.dots {
+    position: absolute;
+
+    width: 120px;
+    height: 160px;
+
+    background-image: radial-gradient(
+        #9200ff 3px,
+        transparent 3px
+    );
+
+    background-size: 25px 25px;
+}
+
+.dots-left {
+    bottom: 50px;
+    left: 30px;
+}
+
+.dots-right {
+    top: 30px;
+    right: 40px;
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .top-wave {
+        width: 350px;
+        height: 220px;
+    }
+
+    .bottom-wave {
+        width: 450px;
+        height: 250px;
+    }
+
+}
+
+    /* Navbar */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 8%;
+    }
+
+    .logo {
+        font-size: 24px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+        gap: 1px;
+    
+    }
+/* 
+    .logo span {
+      color: #a855f7;
+      font-size: 35px    } */
+
+    .sg-box{
+    position: relative;
+    align-items: center;
+    font-size: 80px;
+       /* यह ज़रूरी है ताकि अंदर के अक्षर इसी बॉक्स के हिसाब से सेट हों */
+    width: 125px;
+    height: 170px;
+    font-weight: 900;
+    }
+
+    .letter-g {
+        position: relative;
+        top: 20px;
+        left: 35px;
+        font-size: 80px;
+        color: rgb(255, 255, 255);
+        z-index: 1;           /* कम नंबर = पीछे रहेगा */
+    }
+
+    .letter-s {
+        position: absolute;
+        top: 10px;            /* इसे थोड़ा ऊपर या नीचे खिसकाकर एडजस्ट करें */
+        left: 10px;
+        font-size: 80px;
+        z-index: 2;    
+        background: linear-gradient(90deg, #b152d3, #da3ff9);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;       /* ज़्यादा नंबर = ऊपर रहेगा */
+    }
+
+    .menu a {
+      color: #ccc;
+      text-decoration: none;
+      margin: 0 12px;
+      padding: 8px 16px;
+      border-radius: 20px;
+    }
+
+    .menu a.active,
+    .menu a:hover {
+      background: linear-gradient(90deg, #6825a7, #f63bd4);
+      color: white;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 8%;
+      flex-wrap: wrap;
+    }
+
+    .text {
+      max-width: 500px;
+    }
+
+    .badge {
+      display: inline-block;
+      border: 1px solid #555;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 58px;
+      margin-bottom: 10px;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg, #9333ea, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    h2 span {
+      color: #38bdf8;
+    }
+
+    p {
+      font-size: 18px;
+      color: #bbb;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: linear-gradient(135deg, #9333ea, #2563eb);
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 25px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .btn-blue:hover {
+      background: purple;
+      animation-duration: 6s;
+      transition-duration: 4s;
+    }
+
+    .btn-border {
+      border: 2px solid #38bdf8;
+    }
+
+    /* Photo Circle */
+    .photo-box {
+      position: relative;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #9333ea, #2563eb);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      overflow: hidden;
+      margin-top: 20px;
+    }
+
+    .photo-box img {
+      width: 90%;
+      height: auto;
+    }
+
+    footer {
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 40px;
+    border-top: 1px solid #8500ff;
+    color: #ddd;
+    background-color: #19084a;
+}
+  </style>
+</head>
+<body>
+  <div class="background-design">
+
+    <div class="top-wave"></div>
+
+    <div class="purple-circle"></div>
+
+    <div class="glow glow-one"></div>
+
+    <div class="glow glow-two"></div>
+
+    <div class="bottom-wave"></div>
+
+    <div class="dots dots-left"></div>
+
+    <div class="dots dots-right"></div>
+
+</div>
+  <!-- Navbar -->
+  <header>
+    <div class="logo">
+        <div class="sg-box">
+            <span class="letter-s">S</span>
+            <span class="letter-g">G</span>
+        </div>Sanjay Gangwar</div>
+    <div class="menu">
+      <a href="index.html" class="active">🏛️ Home</a>
+      <a href="about.html">👤 About</a>
+      <a href="project.html"> 🚀 Projects</a>
+      <a href="contact.html">📧 Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="home" class="hero">
+    <div class="text">
+      <div class="badge">🚀 Welcome to my Portfolio</div>
+      <h1>Hi, I'm <br> Sanjay <span>Gangwar</span></h1>
+      <h2>Web <span>Developer</span> & Programmer</h2>
+      <ul><li>
+        <p>I love coding, building beautiful websites and learning new technologies like Java, Python MERN Stack & more.</p>
+        </li>
+        <li>
+        <p>Blending clean code with modern design to creat websites that stand out. Obsessed with learning, building, and solving real-world problems.</p> 
+        </li>
+        </ul>
+      </p>
+      <a href="contact.html" class="btn btn-blue">Hire Me</a>
+      <a href="/my portfolio/files/cv.png" class="btn btn-border">Download CV</a>
+    </div>
+
+    <div class="photo-box">
+      <!-- अपनी फोटो का नाम profile.png रखकर इसी फोल्डर में सेव करें -->
+      <img src="/my portfolio/files/img.png" alt="My Photo">
+    </div>
+  </main>
+
+
+  <footer>
+  © 2026 Sanjay Gangwar | All Rights Reserved ❤️
+  </footer>
+
+</body>
+</html>
